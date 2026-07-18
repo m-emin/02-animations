@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://dge21uep0uvn0"]
 
+[ext_resource type="Texture2D" uid="uid://bieae66cobaaw" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_attack0.png" id="1_32hag"]
 [ext_resource type="Texture2D" uid="uid://b6qjcm0icd50a" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_idle.png" id="1_hg6s5"]
 [ext_resource type="Texture2D" uid="uid://c0nfj13ahcjsx" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk1.png" id="2_8t03j"]
+[ext_resource type="Texture2D" uid="uid://bwmftsfqnr7pd" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_attack1.png" id="2_tqiix"]
 [ext_resource type="Texture2D" uid="uid://84oihcwcnhi" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk2.png" id="3_2ieo8"]
+[ext_resource type="Texture2D" uid="uid://d003irlqcoujm" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_attack2.png" id="3_e7oew"]
 [ext_resource type="Texture2D" uid="uid://bphj4t0ldcn4x" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk3.png" id="4_ebec5"]
+[ext_resource type="Texture2D" uid="uid://b1qjlgrb3u0ok" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_run0.png" id="5_c35mf"]
 [ext_resource type="Texture2D" uid="uid://e3mafykmtsr7" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk4.png" id="5_yllr7"]
+[ext_resource type="Texture2D" uid="uid://dg7iwnidk8rt" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_run1.png" id="6_65viv"]
 [ext_resource type="Texture2D" uid="uid://4di0aum7r6is" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk5.png" id="6_kb6p2"]
 [ext_resource type="Texture2D" uid="uid://idjmwb8ml41l" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk6.png" id="7_wodsf"]
+[ext_resource type="Texture2D" uid="uid://34vwryshsy33" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_run2.png" id="7_x7c3f"]
 [ext_resource type="Texture2D" uid="uid://cdfjh1gldwdo7" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk7.png" id="8_32hag"]
 [ext_resource type="Texture2D" uid="uid://cfcgfn1m67pyq" path="res://assets/kenney_assets/Male adventurer/PNG/Poses/character_maleAdventurer_walk0.png" id="9_tqiix"]
 [ext_resource type="Script" uid="uid://br7nw3eghultp" path="res://player/player.gd" id="10_8t03j"]
@@ -15,10 +21,38 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("1_32hag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tqiix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_e7oew")
+}],
+"loop": 1,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("1_hg6s5")
 }],
 "loop": 1,
 "name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_c35mf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_65viv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_x7c3f")
+}],
+"loop": 1,
+"name": &"run",
 "speed": 5.0
 }, {
 "frames": [{
@@ -53,5 +87,6 @@ animations = [{
 
 [node name="player" type="AnimatedSprite2D" unique_id=2112116925]
 sprite_frames = SubResource("SpriteFrames_kqu6x")
-animation = &"idle"
+animation = &"run"
 script = ExtResource("10_8t03j")
+speed = null

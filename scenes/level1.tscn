@@ -5,3 +5,5 @@
 [node name="Level1" type="Node2D" unique_id=1851635419]
 
 [node name="player" parent="." unique_id=2112116925 instance=ExtResource("1_g2h75")]
+position = Vector2(47, 50)
+speed = 200
